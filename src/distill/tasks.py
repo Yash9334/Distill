@@ -34,7 +34,7 @@ _add = r"(?:add|write|generate|create)\s+(?:(?:a|the|some|missing)\s+)*"
 _adj = r"(?:(?:good|short|concise|clear|better|conventional|one-line|brief|detailed)\s+)*"
 _art = r"(?:(?:a|an|the|me a|me an)\s+)?"
 # A request for a parser (etc.) is about writing software, not drafting the artifact.
-_not_tool = r"(?![^\S\r\n]+(?:parser|validator|linter|generator)s?\b)"
+_not_tool = r"(?![^\S\r\n]+(?:parser|validator|linter|generator|template|hook)s?\b)"
 DETECTORS = {
     "commit-message": rf"{_p}(?:{_verb}\s+{_art}{_adj}commit (?:message|msg)\b{_not_tool}"
     r"|commit message (?:for|from)\b)",
